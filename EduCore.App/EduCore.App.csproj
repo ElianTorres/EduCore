@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
   <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
   <PropertyGroup>
@@ -48,6 +48,14 @@
   </ItemGroup>
   <ItemGroup>
     <Compile Include="Data\ConexionBD.cs" />
+    <Compile Include="Data\SeguridadRepository.cs" />
+    <Compile Include="Data\RendimientoRepository.cs" />
+    <Compile Include="Forms\FrmLogin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\FrmModulosV3.cs">
+      <SubType>Form</SubType>
+    </Compile>
     <Compile Include="Data\AcademicoRepository.cs" />
     <Compile Include="Models\Asignatura.cs" />
     <Compile Include="Models\Matricula.cs" />

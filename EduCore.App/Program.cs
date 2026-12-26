@@ -16,7 +16,18 @@ namespace EduCore.App
         {
             Application.EnableVisualStyles();
             Application.SetCompatibleTextRenderingDefault(false);
-            Application.Run(new Forms.FrmMenuPrincipal());
+            while (true)
+            {
+                using (var login = new Forms.FrmLogin())
+                {
+                    if (login.ShowDialog() != DialogResult.OK) break;
+                    using (var menu = new Forms.FrmMenuPrincipal(login.Sesion))
+                    {
+                        Application.Run(menu);
+                        if (!menu.CerrarSesion) break;
+                    }
+                }
+            }
         }
     }
 }

@@ -192,7 +192,7 @@ namespace EduCore.App.Data
             if (sql != null)
             {
                 if (sql.Number == 2601 || sql.Number == 2627)
-                    return "Ya existe ese código o esa matrícula (estudiante, asignatura y periodo).";
+                    return "Ya existe un registro con ese identificador o combinación de datos (código, matrícula, evaluación o cuenta).";
                 if (sql.Number == 547)
                     return "No se puede realizar la operación: existen registros relacionados o una restricción no se cumple. Para conservar el historial, desactiva la asignatura o cancela la matrícula.";
                 if (sql.Number >= 51000 && sql.Number <= 51099) return sql.Message;
